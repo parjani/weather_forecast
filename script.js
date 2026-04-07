@@ -37,7 +37,7 @@ function hideRightSection() {
   // hide right section
   rightSection.style.display = "none";
 
-  // ✅ reset layout to center
+  //  reset layout to center
   mainContainer.classList.remove("md:flex-row");
   mainContainer.classList.add("justify-center", "items-center");
 }
@@ -104,7 +104,7 @@ async function fetchForecast(city) {
       (${formattedDate})
     </p>
 
-    <!-- ✅ Weather Icon -->
+    <!--  Weather Icon -->
     <img 
       src="https://openweathermap.org/img/wn/${icon}.png" 
       alt="weather icon"
@@ -150,7 +150,7 @@ function toggleUnit() {
     currentUnit = "C";
   }
 
-  // ✅ update forecast also
+  //  update forecast also
   renderForecast();
 }
 
@@ -195,7 +195,7 @@ function renderForecast() {
     let temp = day.main.temp;
     const icon = day.weather[0].icon;
 
-    // ✅ convert if needed
+    //  convert if needed
     if (currentUnit === "F") {
       temp = (temp * 9 / 5) + 32;
     }
@@ -207,7 +207,7 @@ function renderForecast() {
       (${formattedDate})
     </p>
 
-    <!-- ✅ Icon -->
+    <!--  Icon -->
     <img 
       src="https://openweathermap.org/img/wn/${icon}.png" 
       alt="weather icon"
@@ -310,7 +310,7 @@ async function fetchWeatherByCoords(lat, lon) {
       return;
     } else {
 
-      showLayout(); // ✅ only on success
+      showLayout(); //  only on success
 
       const { name, main, weather } = data;
       const icon = weather[0].icon;
@@ -325,7 +325,7 @@ async function fetchWeatherByCoords(lat, lon) {
       <span class="text-2xl font-bold">(${today})</span>
     </div>
 
-    <!-- ✅ Toggle Button -->
+    <!--  Toggle Button -->
     <button onclick="toggleUnit()"
       class="bg-gray-200 hover:bg-gray-300 text-black px-3 py-1 rounded text-sm">
       °C / °F
@@ -373,7 +373,7 @@ function selectRecentCity() {
 
   if (city) {
     displayWeather(city);
-    fetchForecast(city); // ✅ ADD THIS
+    fetchForecast(city); //  ADD THIS
   }
 }
 
@@ -403,7 +403,7 @@ async function displayWeather(city) {
       const { name, main, weather } = data;
       const icon = weather[0].icon;
 
-      // ✅ NOW correct
+      //  NOW correct
       currentTempC = main.temp;
       currentUnit = "C";
 
