@@ -1,0 +1,188 @@
+@tailwind utilities;
+
+#weatherResult {
+
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.right-section {
+    display: none;
+}
+
+/* Default tweaks */
+#mainContainer {
+    display: flex;
+    flex-direction: row;
+    min-height: auto
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+    header h1 {
+        font-size: 30px !important;
+    }
+
+    header p {
+        font-size: 18px !important;
+    }
+
+    .text-black {
+        font-size: 21px !important;
+    }
+
+    h2{
+        font-size: 21px !important;
+    }
+
+    p{
+        font-size: 21px !important;
+        margin-top: 12px !important;
+    }
+    a{
+        font-size: 21px !important;
+    }
+
+    #mainContainer {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        min-height: auto
+    }
+
+    #forecast {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .right-section {
+        width: 100% !important;
+    }
+
+    .bg-white {
+        width: 100% !important;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 24px;
+        /* was 22 → increased */
+    }
+
+    header p {
+        font-size: 15px;
+        /* was 14 → increased */
+        padding: 0 12px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    #cityInput {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    #weatherResult p {
+        font-size: 14px;
+    }
+
+    #weatherResult h2 {
+        font-size: 20px;
+    }
+
+    #mainContainer {
+        flex-direction: column;
+        padding: 0 15px;
+        min-height: auto
+    }
+
+    #forecast {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Form Card */
+    #mainContainer>div:first-child {
+        width: 100% !important;
+        padding: 20px;
+    }
+
+    /* Result Card */
+    .right-section {
+        width: 100% !important;
+        padding: 15px;
+    }
+
+    /* Buttons stack */
+    .flex.gap-2 {
+        flex-direction: column;
+    }
+
+    .flex.gap-2 button,
+    .flex.gap-2 select {
+        width: 100%;
+    }
+
+    /* Forecast cards scroll smoother */
+    #forecast {
+        gap: 10px;
+    }
+
+    #forecast>div {
+        min-width: 140px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 300px) {
+    header h1 {
+        font-size: 24px;
+        /* was 22 → increased */
+    }
+
+    header p {
+        font-size: 15px;
+        /* was 14 → increased */
+        padding: 0 12px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    #cityInput {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    #weatherResult p {
+        font-size: 14px;
+    }
+
+    #weatherResult h2 {
+        font-size: 20px;
+    }
+
+    #forecast>div {
+        min-width: 120px;
+        padding: 10px;
+    }
+
+    #forecast img {
+        width: 40px;
+    }
+}
